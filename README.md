@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Ayaan Ahmad</h1>
+<h1 align="center">Hi, I'm Ayaan Ahmad</h1>
 <h3 align="center">Fresher MERN Stack Developer | React • Node • MongoDB</h3>
 
 <p align="center">
