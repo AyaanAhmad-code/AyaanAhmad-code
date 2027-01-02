@@ -14,7 +14,7 @@
 - 🌐 Experience with **Context API & Axios**
 - 🧠 Currently learning **Node.js, Express & MongoDB**
 - 🎨 Focused on **clean UI, reusable components & scalability**
-- 🚀 Actively building real-world projects to grow as a develope
+- 🚀 Actively building real-world projects to grow as a developer
 
 ---
 
